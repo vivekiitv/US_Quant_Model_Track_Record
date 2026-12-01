@@ -3,6 +3,15 @@
 Dated log of the strategy specification, model versions, and any operational events (missed days,
 corrections). Append-only — past entries are never edited.
 
+## 2026-12-01 — data update: corrected company-to-patent mapping from the 2026-11-30 signal; no history restated
+
+From the 2026-11-30 alpha onward, the model's two patent-based inputs use a corrected mapping between listed
+companies and the patents they own: subsidiaries named in annual-report subsidiary lists, own-name variants and
+corporate successors after mergers and renamings are now linked. The model, its other inputs, the portfolio
+construction and the mandate are unchanged. Alpha files, ledgers and optimizer outputs through 2026-11-27 are
+untouched. The first target solved with the corrected mapping is `optimizer_output/20261201`; the normal
+monthly turnover limit applies, so holdings adjust gradually.
+
 ## 2026-11-02 — notice, published intra-session: today's committed optimizer target will NOT be traded; mandate correction (index membership) + model update; October rebalance deferred one session
 
 **The superseded targets.** These were committed on 2026-10-31 for trade date 2026-11-02, solved on the
