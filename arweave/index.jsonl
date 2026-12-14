@@ -578,3 +578,4 @@
 {"path":"alpha/20261211/alpha.sha256.ots","tx":"KZ4HrurTkqIYxvzDbNiH31eujpM04Rp7B02Ke1ZVf-s","sha256":"72cdae775e2ae6c68630069db139c511dfde455242bfa22d61c8d36e0e51a3ce","bytes":945,"winc":"24181039","kind":"alpha","uploaded":"2026-12-12T11:50:06.025Z"}
 {"path":"_MANIFEST","tx":"iwzg2-bw4VL_pC35P2lXIDQEB3nNY7HiT_KSEvJk4OA","kind":"manifest","paths":429,"uploaded":"2026-12-12T11:50:09.834Z"}
 {"path":"_MANIFEST","tx":"iwzg2-bw4VL_pC35P2lXIDQEB3nNY7HiT_KSEvJk4OA","kind":"manifest","paths":429,"uploaded":"2026-12-13T11:50:08.196Z"}
+{"path":"_MANIFEST","tx":"iwzg2-bw4VL_pC35P2lXIDQEB3nNY7HiT_KSEvJk4OA","kind":"manifest","paths":429,"uploaded":"2026-12-14T11:50:07.637Z"}
