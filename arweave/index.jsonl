@@ -620,3 +620,7 @@
 {"path":"_MANIFEST","tx":"f-bdyqu7ZV7cidC1DzYQd6XNVu9X0kkKATgk0PmkrQk","kind":"manifest","paths":456,"uploaded":"2026-12-26T11:50:07.725Z"}
 {"path":"_MANIFEST","tx":"f-bdyqu7ZV7cidC1DzYQd6XNVu9X0kkKATgk0PmkrQk","kind":"manifest","paths":456,"uploaded":"2026-12-27T11:50:08.089Z"}
 {"path":"_MANIFEST","tx":"f-bdyqu7ZV7cidC1DzYQd6XNVu9X0kkKATgk0PmkrQk","kind":"manifest","paths":456,"uploaded":"2026-12-28T11:50:07.764Z"}
+{"path":"alpha/20261228/alpha.enc","tx":"GctJcTyM7lh5keP7lCwyDGPCsa_XjmlLXOjZWBWJXjI","sha256":"25a7941162eb03e1b0e9d91f5c3ac78d2a73954b4ea139873d30bb8daab326d4","bytes":80536,"winc":"854354840","kind":"alpha","uploaded":"2026-12-29T11:50:04.942Z"}
+{"path":"alpha/20261228/alpha.sha256","tx":"ahVLi_LU-ga1whkjVeGF-CG7SBz7U_kyiAtoF8X4XjY","sha256":"25a7941162eb03e1b0e9d91f5c3ac78d2a73954b4ea139873d30bb8daab326d4","bytes":65,"winc":"13919982","kind":"alpha","uploaded":"2026-12-29T11:50:05.205Z"}
+{"path":"alpha/20261228/alpha.sha256.ots","tx":"7EQxIEdwfLj_5yhUgjjBjQ-bCWb5gfweufqTi81ZdEI","sha256":"25a7941162eb03e1b0e9d91f5c3ac78d2a73954b4ea139873d30bb8daab326d4","bytes":595,"winc":"19642483","kind":"alpha","uploaded":"2026-12-29T11:50:05.448Z"}
+{"path":"_MANIFEST","tx":"CsdKpiilv_1Z2ftk3atEeJI4uW_sta3H735w4Fd0O0M","kind":"manifest","paths":459,"uploaded":"2026-12-29T11:50:09.260Z"}
