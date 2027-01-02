@@ -639,3 +639,4 @@
 {"path":"live/r1000_long_short/optimizer_output/20270104/optimizer.sha256","tx":"9lLpDlZnmdFu1mT1vdZDr7HfgS-eglFTHimsXR8Wzxw","sha256":"a7a838d0699b1b8908a239a5ee89ce9baa254d385c56e7c7be191e319697fd36","bytes":65,"winc":"14205657","kind":"live","uploaded":"2027-01-01T11:50:08.312Z"}
 {"path":"live/r1000_long_short/optimizer_output/20270104/optimizer.sha256.ots","tx":"AQ8K82sfdjLeNmDcAbW2F-Sr4Nc0GEyYdK42iJ4UyL4","sha256":"a7a838d0699b1b8908a239a5ee89ce9baa254d385c56e7c7be191e319697fd36","bytes":945,"winc":"23465178","kind":"live","uploaded":"2027-01-01T11:50:08.534Z"}
 {"path":"_MANIFEST","tx":"aF7MTr0euT14FqJKfRC3cMl3cdcHlpaUXbGhXPzddy8","kind":"manifest","paths":471,"uploaded":"2027-01-01T11:50:10.968Z"}
+{"path":"_MANIFEST","tx":"aF7MTr0euT14FqJKfRC3cMl3cdcHlpaUXbGhXPzddy8","kind":"manifest","paths":471,"uploaded":"2027-01-02T11:50:07.563Z"}
